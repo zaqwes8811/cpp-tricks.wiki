@@ -15,7 +15,7 @@ http://www.chromium.org/blink/coding-style
 
 http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
 
-##За основу GoogleStyle, он более подробный и обоснованный.
+####За основу GoogleStyle, он более подробный и обоснованный.
 
 **Нравится в Google:**
 
