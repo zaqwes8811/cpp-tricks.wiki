@@ -9,12 +9,9 @@
 - Фреймворк для симуляции [Google C++ Mocking Framework](https://code.google.com/p/googlemock/)
 - http://www.chromium.org/developers/how-tos/visualstudio-tricks - навстройка студии
 
-Свести Google and Blink C++ code style в один. Еще можно полистать "Стандарты кодирования С++"
-http://www.chromium.org/blink/coding-style
-
-http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
-
-####За основу GoogleStyle, он более подробный и обоснованный.
+###Сведены Google and Blink C++ code style в один. Еще можно полистать "Стандарты кодирования С++".
+- http://www.chromium.org/blink/coding-style
+- http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
 
 **Нравится в Google:**
 
@@ -24,7 +21,7 @@ http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
 http://www.chromium.org/developers/coding-style/cpp-dos-and-donts 
 
 - Avoid doing complex initialization in constructors - отдельно выделю, а то бросал исключения в констр.
-Лучше передать сконструированные объекты, через DI. Плюс это улучшает тастабильность
+Лучше передать сконструированные объекты, через DI. Плюс это улучшает тестабильность
 
 - Interfaces naming
 - Имена полей класса - Typically a variable would be called foo_ and the accessor function foo(). You may also want a mutator function set_foo().
@@ -61,13 +58,13 @@ Decision: We use C++ exceptions. Exception safety requires both RAII and differe
 - std:: everywhere
 
 
-**Не нравится в 'Cтандартах кодирования С++'**:
+**Не нравится в 'Стандартах кодирования С++'**:
 
 - нельзя использовать using in headers, хотя...
 
 ###**Итого:**
 
-- За основу Google Style
+- За основу GoogleStyle, он более подробный и обоснованный
 - Используем исключение, а значить нужно писать безопасный в плане исключений код - замки, смарт-поинтеры и т.п.
 - В заголовок любого реализационного файла проекта(*.cc), не библиотечного и не реюзабильного включеть "config.h" - первым! 
 - Имена переменных и методов как в Java - someField_ (private) someField__ protected - s_someField - статические данные - лучше не использовать.
