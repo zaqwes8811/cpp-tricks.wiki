@@ -8,5 +8,6 @@
 https://bitbucket.org/gangsofmart/controller-transmitters/issue/2/google-and-blink-c-code-style)
 - Тестовый фреймворк [Google C++ Testing Framework](https://code.google.com/p/googletest/) 
 - Фреймворк для симуляции [Google C++ Mocking Framework](https://code.google.com/p/googlemock/)
+- http://www.chromium.org/developers/how-tos/visualstudio-tricks - навстройка студии
 
 Для C
