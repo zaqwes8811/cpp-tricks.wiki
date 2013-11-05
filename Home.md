@@ -78,5 +78,5 @@ http://habrahabr.ru/post/194752/
 http://www.codingstandard.com/HICPPCM/
 
 **Для C**
+- http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.38.4238&rep=rep1&type=pdf Recommended C Style and Coding Standards L.W. Cannon and other
 - http://www.barrgroup.com/Coding-Standard-Muse
-- http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.38.4238&rep=rep1&type=pdf
