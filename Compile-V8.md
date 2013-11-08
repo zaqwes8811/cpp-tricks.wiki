@@ -22,7 +22,7 @@ Top https://code.google.com/p/v8/wiki/BuildingWithGYP
 
 **Tests:**
 
--  `v8\\third_party\\python_26\\python.exe tools/run-tests.py --buildbot --outdir build --arch ia32 --mode Release`
+-  `v8\\third_party\\python_26\\python.exe tools/run-tests.py --buildbot --outdir v8/build --arch ia32 --mode Release`
 
 **First project**
 
