@@ -2,7 +2,6 @@
 
 https://code.google.com/p/v8/wiki/BuildingWithGYP
 
-https://clearscript.codeplex.com/workitem/20 - сразу проблемы
 
 **Deps:**
 
@@ -36,4 +35,5 @@ Remarks:
 svn checkout --force https://src.chromium.org/chrome/trunk/deps/third_party/icu46 third_party/icu --revision 214189 - *Not work*
 
 - Еще проблемы и решения:
+https://clearscript.codeplex.com/workitem/20 - сразу проблемы
 https://groups.google.com/forum/#!topic/v8-users/nkaXNUVJMDg  !!
