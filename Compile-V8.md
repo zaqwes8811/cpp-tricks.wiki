@@ -1,6 +1,6 @@
 Top https://code.google.com/p/v8/wiki/BuildingWithGYP
 
-###Windows7 / ia32 / VSPE2008
+###Windows7 / ia32 / VSPE2008 / VSEE2010
 
 **Deps:**
 
