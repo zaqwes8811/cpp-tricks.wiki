@@ -1,8 +1,11 @@
 **Windows7 / ia32 / VSPE2008**
+
 https://code.google.com/p/v8/wiki/BuildingWithGYP
+
 https://clearscript.codeplex.com/workitem/20 - сразу проблемы
 
 **Deps:**
+
 `svn checkout http://v8.googlecode.com/svn/trunk/ v8`
 `svn co http://src.chromium.org/svn/trunk/tools/third_party/python_26@89111 v8/third_party/python_26`
 `svn co http://src.chromium.org/svn/trunk/deps/third_party/cygwin@66844 v8/third_party/cygwin`
@@ -10,20 +13,25 @@ https://clearscript.codeplex.com/workitem/20 - сразу проблемы
 `svn co http://gyp.googlecode.com/svn/trunk/ v8/third_party/gyp-read-only`
 
 **Prebuild:**
+
 - `v8\\build\\gyp_v8` **rename to**` v8\\build\\gyp_v8.py`
 - **copy** `v8\third_party\gyp-read-only\pylib\gyp` **to** `v8\third_party\python_26\Lib`
 - `v8\\third_party\\python_26\\python.exe v8\\build\\gyp_v8.py`
 
 **Build:**
+
 - Open sln in v8/build
 
 **Tests**
+
 -  `v8\\third_party\\python_26\\python.exe tools/run-tests.py --buildbot --outdir build --arch ia32 --mode Release`
 
 **First project**
+
 - deps - `libs: v8_base.ia32.lib WSock32.Lib v8_snapshot.lib icuuc.lib icui18n.lib WINMM.LIB`
 
 Remarks:
+
 - https://code.google.com/p/v8/issues/detail?id=2901
 svn checkout --force https://src.chromium.org/chrome/trunk/deps/third_party/icu46 third_party/icu --revision 214189 - *Not work*
 
