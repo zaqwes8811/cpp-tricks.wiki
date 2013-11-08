@@ -1,7 +1,6 @@
+Top https://code.google.com/p/v8/wiki/BuildingWithGYP
+
 ###Windows7 / ia32 / VSPE2008
-
-https://code.google.com/p/v8/wiki/BuildingWithGYP
-
 
 **Deps:**
 
@@ -21,7 +20,7 @@ https://code.google.com/p/v8/wiki/BuildingWithGYP
 
 - Open sln in v8/build
 
-**Tests**
+**Tests:**
 
 -  `v8\\third_party\\python_26\\python.exe tools/run-tests.py --buildbot --outdir build --arch ia32 --mode Release`
 
@@ -29,7 +28,7 @@ https://code.google.com/p/v8/wiki/BuildingWithGYP
 
 - deps - `libs: v8_base.ia32.lib WSock32.Lib v8_snapshot.lib icuuc.lib icui18n.lib WINMM.LIB`
 
-Remarks:
+**Remarks:**
 
 - https://code.google.com/p/v8/issues/detail?id=2901
 svn checkout --force https://src.chromium.org/chrome/trunk/deps/third_party/icu46 third_party/icu --revision 214189 - *Not work*
