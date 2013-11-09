@@ -11,6 +11,7 @@ _**Cons:**_
 - docs is bad 
 - vs2012 использовать проблемно
 - no-thread-safe
+- JavaScript is terrable
 
 _**Pro:**_
 
