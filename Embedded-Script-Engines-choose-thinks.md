@@ -20,3 +20,5 @@ https://github.com/scen/stanleycen.com/blob/master/posts/embedded-scripting-js-v
 http://stackoverflow.com/questions/5179906/embedding-mono-vs-google-v8
 
 http://stackoverflow.com/questions/11288084/embedding-javascript-into-an-application-like-lua
+
+люди выбирают Lua
