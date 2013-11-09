@@ -2,17 +2,30 @@
 
 - http://realmensch.org/blog/fun-lua-bindings !!
 - mLuabind нужна библиотека Loki
+- may be used in threads?
 
-**JavaScript:**
+**JavaScript / V8:**
 
-- V8 - docs is bad
+_**Cons:**_
+- docs is bad 
+- vs2012 использовать проблемно
+- no-thread-safe
+
+_**Pro:**_
+
+- Chrome
+- Looks good source code
+
 
 **Dart:**
 
-**Python** - похоже слишком медленный
+**Python** 
+
+- похоже слишком медленный
 
 **_Summary:_**
 
+========
 **Lua vs V8**
 
 _https://github.com/scen/stanleycen.com/blob/master/posts/embedded-scripting-js-vs-lua.md!!_
