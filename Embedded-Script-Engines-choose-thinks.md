@@ -15,7 +15,7 @@
 
 **Lua vs V8**
 
-https://github.com/scen/stanleycen.com/blob/master/posts/embedded-scripting-js-vs-lua.md
+_https://github.com/scen/stanleycen.com/blob/master/posts/embedded-scripting-js-vs-lua.md!!_
 
 http://stackoverflow.com/questions/5179906/embedding-mono-vs-google-v8
 
