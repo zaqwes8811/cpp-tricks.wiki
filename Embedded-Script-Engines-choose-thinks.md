@@ -1,7 +1,7 @@
 Lua
 
-- http://realmensch.org/blog/fun-lua-bindings
-- mLuabind
+- http://realmensch.org/blog/fun-lua-bindings !!
+- mLuabind нужна библиотека Loki
 
 JavaScript
 
