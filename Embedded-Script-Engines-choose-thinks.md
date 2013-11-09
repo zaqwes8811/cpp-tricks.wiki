@@ -34,6 +34,8 @@ _**Pro:**_
 
 _https://github.com/scen/stanleycen.com/blob/master/posts/embedded-scripting-js-vs-lua.md!!_
 
+http://martinsprogrammingblog.blogspot.ru/2013/01/embedding-new-runtime-into-your-legacy.html - comparing
+
 http://stackoverflow.com/questions/5179906/embedding-mono-vs-google-v8
 
 http://stackoverflow.com/questions/11288084/embedding-javascript-into-an-application-like-lua
