@@ -1,10 +1,10 @@
-**Lua:**
+###**Lua:**
 ========
 - http://realmensch.org/blog/fun-lua-bindings !!
 - mLuabind нужна библиотека Loki
 - may be used in threads?
 
-**JavaScript / V8:**
+###**JavaScript / V8:**
 ========
 _**Cons:**_
 - docs is bad 
@@ -17,14 +17,14 @@ _**Pro:**_
 - Looks good source code
 
 
-**Dart:**
+###**Dart:**
 ========
 
-**Python** 
+###**Python** 
 ========
 - похоже слишком медленный
 
-**_Summary:_**
+###**_Summary:_**
 ========
 
 **Lua vs V8**
