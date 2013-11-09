@@ -14,7 +14,7 @@ _**Cons:**_
 - JavaScript is terrable
 
 _**Pro:**_
-
+- Faster JS engine
 - Chrome
 - Looks good C++ source code
 - In my project used JavaScript, exist some code
