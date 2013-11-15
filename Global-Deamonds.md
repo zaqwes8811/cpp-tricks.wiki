@@ -2,7 +2,8 @@
 
 - Не создавать новых проектов в репозитории
 - Разделять проект и исходные файлы
-- Комплект файлов - some_name.cc, some_name.h, some_name_test.cc - не обязательно, чтобы в одном файле был один класс
+- Комплект файлов - some_name.cc, some_name.h, some_name_test.cc - не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and ***_bench.cc** files you don't want
+   to build. There should only be one .cc file with a main() in your project." 
 - [Требования для повышения тестабильности](http://misko.hevery.com/code-reviewers-guide/)
 - Исходные файлы оформлены согласно принятому у нас стилю для С++
 - Тестовый фреймворк [Google C++ Testing Framework](https://code.google.com/p/googletest/) 
