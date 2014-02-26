@@ -26,7 +26,7 @@
    to build. There should only be one .cc file with a main() in your project." 
 
 - [Требования для повышения тестабильности](http://misko.hevery.com/code-reviewers-guide/)
-- Исходные файлы оформлены согласно принятому у нас стилю для С++
+- Исходные файлы оформлены согласно принятому стилю для С++
 - Тестовый фреймворк [Google C++ Testing Framework](https://code.google.com/p/googletest/) 
 - Фреймворк для симуляции [Google C++ Mocking Framework](https://code.google.com/p/googlemock/)
 - http://www.chromium.org/developers/how-tos/visualstudio-tricks - навстройка студии
