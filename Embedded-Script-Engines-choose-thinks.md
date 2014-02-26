@@ -8,7 +8,8 @@
 ###**JavaScript / V8:**
 ========
 _**Cons:**_
-- docs is bad 
+- Не просто обертывать Boost.Python много проще
+- docs is bad
 - vs2012 использовать проблемно
 - no-thread-safe
 - JavaScript is terrable
