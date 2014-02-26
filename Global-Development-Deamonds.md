@@ -5,13 +5,21 @@
 - Комплект файлов 
 
 > some_name.cc,
+
 > some_name.h, 
+
 > some_name_test.cc 
+
 > some_name_benchmark.cc
+
 > some_name_py.h
+
 > some_name_py.h
+
 > some_name_py_test.h
+
 > some_name_py_test.py
+
 > setup.py
 > 
 - не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
