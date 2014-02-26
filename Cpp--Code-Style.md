@@ -25,6 +25,7 @@ http://www.chromium.org/developers/coding-style/cpp-dos-and-donts
 
 - Запрет исключений. А что в замен - вот это проблема? Коды ошибок?
 Decision: We use C++ exceptions. Exception safety requires both RAII and different coding practices.
+Но вообще - если используешь коды ошибок - ясно когда код плох, но вот отличить код, безопасный в плане искл. от опасного на вид трудно.
 
 - имена переменных, хотяя... они как в питоне. Нет нотация имени переменной должна совпадать с нотацией метода, иначе выглядит плохо
 
