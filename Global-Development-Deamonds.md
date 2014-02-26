@@ -3,11 +3,25 @@
 - Не создавать новых проектов в репозитории
 - Разделять проект и исходные файлы
 - Комплект файлов 
-
-> some_name.cc, 
+> some_name.cc,
+> 
 > some_name.h, 
+>
 > some_name_test.cc 
-> не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
+>
+> some_name_benchmark.cc
+>
+> some_name_py.h
+>
+> some_name_py.h
+>
+> some_name_py_test.h
+> 
+> some_name_test.py
+>
+> setup.py
+> 
+- не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
    to build. There should only be one .cc file with a main() in your project." 
 - [Требования для повышения тестабильности](http://misko.hevery.com/code-reviewers-guide/)
 - Исходные файлы оформлены согласно принятому у нас стилю для С++
