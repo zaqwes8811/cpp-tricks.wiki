@@ -22,7 +22,7 @@
 
 > setup.py
 > 
-- не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
+не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
    to build. There should only be one .cc file with a main() in your project." 
 
 - [Требования для повышения тестабильности](http://misko.hevery.com/code-reviewers-guide/)
