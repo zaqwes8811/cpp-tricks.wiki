@@ -4,9 +4,7 @@
 - Разделять проект и исходные файлы
 - Комплект файлов 
 > some_name.cc,
-
 > some_name.h, 
-
 > some_name_test.cc 
 
 > some_name_benchmark.cc
