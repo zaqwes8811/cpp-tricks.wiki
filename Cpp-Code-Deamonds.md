@@ -12,16 +12,21 @@
 
 > some_name_benchmark.cc
 
-> some_name_py.h
+> With python
+> some_name_py.h  # Содержит инициализирующую модули функцию
 
-> some_name_py.h
+> some_name_py.cc
 
-> some_name_py_test.h
-
+> some_name_py_embtest.cc
+> Pure python call
 > some_name_py_test.py
 
 > setup.py
 > 
+
+> With V8
+
+>
 не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
    to build. There should only be one .cc file with a main() in your project." 
 
