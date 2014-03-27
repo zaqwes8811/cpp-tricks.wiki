@@ -19,7 +19,9 @@ some_name.cc, some_name.h, some_name_test.cc, some_name_benchmark.cc
 
 #####With python:
 
-some_name_py.h(cодержит инициализирующую модули функцию), some_name_py.cc, some_name_py_embtest.cc
+>some_name_py.h(cодержит инициализирующую модули функцию)
+>
+>some_name_py.cc, some_name_py_embtest.cc
 
 #####For call from Python
 
