@@ -17,11 +17,13 @@
 >>
 >>не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
    to build. There should only be one .cc file with a main() in your project." 
+   
 >With python:
 >>some_name_py.h - cодержит инициализирующую модули функцию
 >>
 >>some_name_py.cc, some_name_py_embtest.cc
 >>
+
 >For call from Python
 >>some_name_py_test.py 
 >>setup.py
