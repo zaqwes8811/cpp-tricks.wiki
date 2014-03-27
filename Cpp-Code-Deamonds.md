@@ -2,6 +2,7 @@
 
 - Не создавать новых проектов в репозитории без крайней необходимости
 - Разделять проект и исходные файлы 
+>
 >slns - решения и проекты
 >
 >src/components - исходные коды
@@ -12,7 +13,7 @@
 - Исходные файлы оформлены согласно принятому стилю для С++ (Google C++ Style Guide)
 - Тестовый фреймворк [Google C++ Testing Framework](https://code.google.com/p/googletest/) 
 - Фреймворк для симуляции [Google C++ Mocking Framework](https://code.google.com/p/googlemock/)
-- http://www.chromium.org/developers/how-tos/visualstudio-tricks - навстройка студии
+- http://www.chromium.org/developers/how-tos/visualstudio-tricks - настройка Visual Studio
 
 
 
