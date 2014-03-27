@@ -13,7 +13,13 @@
 
 >Минимальный:
 >>
->>some_name.cc, some_name.h, some_name_test.cc, some_name_benchmark.cc
+>>some_name.cc 
+>>
+>>some_name.h
+>>
+>>some_name_test.cc
+>>
+>>some_name_benchmark.cc
 >>
 >>не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
    to build. There should only be one .cc file with a main() in your project." 
