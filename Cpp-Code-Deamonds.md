@@ -24,7 +24,6 @@
 >>some_name_py.cc, some_name_py_embtest.cc
 >For call from Python
 >>some_name_py_test.py 
->>
 >>setup.py
 
 >With V8:
