@@ -48,7 +48,7 @@
 >>
 >>`some_name_v8_test.cc`
 
-- [Требования для повышения тестабильности](http://misko.hevery.com/code-reviewers-guide/)
+- [Требования для повышения тестабильности http://misko.hevery.com/code-reviewers-guide/](http://misko.hevery.com/code-reviewers-guide/)
 - Исходные файлы оформлены согласно принятому стилю для С++ (Google C++ Style Guide)
 - Тестовый фреймворк [Google C++ Testing Framework](https://code.google.com/p/googletest/) 
 - Фреймворк для симуляции [Google C++ Mocking Framework](https://code.google.com/p/googlemock/)
