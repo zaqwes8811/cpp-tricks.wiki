@@ -50,8 +50,8 @@
 
 - [Требования для повышения тестабильности http://misko.hevery.com/code-reviewers-guide/](http://misko.hevery.com/code-reviewers-guide/)
 - Исходные файлы оформлены согласно принятому стилю для С++ (Google C++ Style Guide)
-- Тестовый фреймворк [Google C++ Testing Framework](https://code.google.com/p/googletest/) 
-- Фреймворк для симуляции [Google C++ Mocking Framework](https://code.google.com/p/googlemock/)
+- Тестовый фреймворк [Google C++ Testing Framework https://code.google.com/p/googlemock/](https://code.google.com/p/googletest/) 
+- Фреймворк для симуляции [Google C++ Mocking Framework https://code.google.com/p/googlemock/](https://code.google.com/p/googlemock/)
 - http://www.chromium.org/developers/how-tos/visualstudio-tricks - настройка Visual Studio
 
 
