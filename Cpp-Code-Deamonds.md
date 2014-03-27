@@ -10,14 +10,6 @@
 >third_party - сторонние библиотеки(не большого размера)
 
 - Комплект файлов 
-- [Требования для повышения тестабильности](http://misko.hevery.com/code-reviewers-guide/)
-- Исходные файлы оформлены согласно принятому стилю для С++ (Google C++ Style Guide)
-- Тестовый фреймворк [Google C++ Testing Framework](https://code.google.com/p/googletest/) 
-- Фреймворк для симуляции [Google C++ Mocking Framework](https://code.google.com/p/googlemock/)
-- http://www.chromium.org/developers/how-tos/visualstudio-tricks - настройка Visual Studio
-
-
-
 
 >Минимальный:
 >>
@@ -37,4 +29,14 @@
 
 >With V8:
 >>some_name_v8.cc
->>
+
+- [Требования для повышения тестабильности](http://misko.hevery.com/code-reviewers-guide/)
+- Исходные файлы оформлены согласно принятому стилю для С++ (Google C++ Style Guide)
+- Тестовый фреймворк [Google C++ Testing Framework](https://code.google.com/p/googletest/) 
+- Фреймворк для симуляции [Google C++ Mocking Framework](https://code.google.com/p/googlemock/)
+- http://www.chromium.org/developers/how-tos/visualstudio-tricks - настройка Visual Studio
+
+
+
+
+
