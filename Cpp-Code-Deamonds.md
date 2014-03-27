@@ -26,9 +26,13 @@
 
 >For call from Python
 >>`some_name_py_test.py`
->>setup.py
+>>
+>>`setup.py`
+
 >With V8:
->>some_name_v8.cc
+>>`some_name_v8.cc`
+>>
+>>`some_name_v8_test.cc`
 
 - [Требования для повышения тестабильности](http://misko.hevery.com/code-reviewers-guide/)
 - Исходные файлы оформлены согласно принятому стилю для С++ (Google C++ Style Guide)
