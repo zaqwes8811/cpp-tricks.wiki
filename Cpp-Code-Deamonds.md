@@ -25,7 +25,7 @@
 >>
 
 >For call from Python
->>some_name_py_test.py 
+>>`some_name_py_test.py`
 >>setup.py
 >With V8:
 >>some_name_v8.cc
