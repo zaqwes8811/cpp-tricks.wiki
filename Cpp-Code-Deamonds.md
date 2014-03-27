@@ -12,14 +12,19 @@
 - Комплект файлов 
 
 >Минимальный:
+>> */config.h - файл конфигурации - добавляется первый во все *.cc файлы
 >>
->>some_name.cc 
+>>some_name.h - классы выполняющие работу
 >>
->>some_name.h
+>>some_name.cc - реализации классов
 >>
->>some_name_test.cc
+>>some_name_test.cc - юниттесты
 >>
->>some_name_benchmark.cc
+>>some_name_benchmark.cc - тестирование производительности
+>>
+>>*_medium_test.cc - тесты подсистем
+>>
+>>*_e2e_test.cc/*_spec_test.cc - сквозные тесты
 >>
 >>Не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
    to build. There should only be one .cc file with a main() in your project." 
@@ -27,7 +32,9 @@
 >With python:
 >>some_name_py.h - cодержит инициализирующую модули функцию
 >>
->>some_name_py.cc, some_name_py_embtest.cc
+>>some_name_py.cc
+>>
+>>some_name_py_embtest.cc
 >>
 
 >For call from Python
