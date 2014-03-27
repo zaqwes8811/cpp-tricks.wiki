@@ -3,11 +3,11 @@
 - Не создавать новых проектов в репозитории без крайней необходимости
 - Разделять проекты и исходные файлы 
 
->slns - решения и проекты
+>`slns` - решения и проекты
 >
->src/components - исходные коды
+>`src/components` - исходные коды
 >
->third_party - сторонние библиотеки(не большого размера)
+>`third_party` - сторонние библиотеки(не большого размера)
 
 - Комплект файлов 
 
@@ -21,7 +21,7 @@
 >>
 >>some_name_benchmark.cc
 >>
->>не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
+>>Не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
    to build. There should only be one .cc file with a main() in your project." 
    
 >With python:
