@@ -1,7 +1,7 @@
 **Требования на исходные файлы части проекта на С++**
 
 - Не создавать новых проектов в репозитории без крайней необходимости
-- Разделять проект и исходные файлы - (slns - решения и проекты, src/components - исходные коды)
+- Разделять проект и исходные файлы - (slns - решения и проекты, src/components - исходные коды, third_party - сторонние библиотеки(не большого размера))
 - Комплект файлов 
 - [Требования для повышения тестабильности](http://misko.hevery.com/code-reviewers-guide/)
 - Исходные файлы оформлены согласно принятому стилю для С++ (Google C++ Style Guide)
@@ -11,20 +11,21 @@
 
 
 
-####Приложение:
+###Приложение:
+####Комплект файлов 
+#####Минимальный:
 
-Комплект файлов 
-- some_name.cc, some_name.h, some_name_test.cc, some_name_benchmark.cc
+some_name.cc, some_name.h, some_name_test.cc, some_name_benchmark.cc
 
-With python :
+#####With python:
 
-some_name_py.h(Содержит инициализирующую модули функцию), some_name_py.cc, some_name_py_embtest.cc
+some_name_py.h(cодержит инициализирующую модули функцию), some_name_py.cc, some_name_py_embtest.cc
 
-Call from Python
+#####For call from Python
 
 some_name_py_test.py, setup.py
 
-With V8:
+#####With V8:
 
 some_name_v8.cc
 
