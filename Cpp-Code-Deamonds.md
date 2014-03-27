@@ -1,7 +1,7 @@
 **Требования на исходные файлы части проекта на С++**
 
 - Не создавать новых проектов в репозитории без крайней необходимости
-- Разделять проект и исходные файлы 
+- Разделять проекты и исходные файлы 
 
 >slns - решения и проекты
 >
@@ -18,25 +18,23 @@
 
 
 
-###Приложение:
-####Комплект файлов 
-#####Минимальный:
 
-some_name.cc, some_name.h, some_name_test.cc, some_name_benchmark.cc
-
-#####With python:
->some_name_py.h - cодержит инициализирующую модули функцию
->
->some_name_py.cc, some_name_py_embtest.cc
-
-#####For call from Python
->some_name_py_test.py 
->
->setup.py
-
-#####With V8:
-
-some_name_v8.cc
-
-не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
+>Минимальный:
+>>
+>>some_name.cc, some_name.h, some_name_test.cc, some_name_benchmark.cc
+>>
+>>не обязательно, чтобы в одном файле был один класс "Manually exclude all the *_test.cc and !!*_bench.cc!! files you don't want
    to build. There should only be one .cc file with a main() in your project." 
+   
+>With python:
+>>some_name_py.h - cодержит инициализирующую модули функцию
+>>
+>>some_name_py.cc, some_name_py_embtest.cc
+>For call from Python
+>>some_name_py_test.py 
+>>
+>>setup.py
+
+>With V8:
+>>some_name_v8.cc
+>>
