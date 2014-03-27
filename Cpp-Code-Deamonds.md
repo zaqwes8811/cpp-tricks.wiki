@@ -31,11 +31,11 @@
    to build. There should only be one .cc file with a main() in your project." 
    
 >With python:
->>some_name_py.h - cодержит инициализирующую модули функцию
+>>`some_name_py.h` - cодержит инициализирующую модули функцию
 >>
->>some_name_py.cc
+>>`some_name_py.cc`
 >>
->>some_name_py_embtest.cc
+>>`some_name_py_embtest.cc`
 >>
 
 >For call from Python
