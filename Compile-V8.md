@@ -4,6 +4,8 @@ Top https://code.google.com/p/v8/wiki/BuildingWithGYP
 
 https://groups.google.com/forum/#!topic/v8-dev/NFU37axHfSU
 
+https://groups.google.com/forum/#!topic/v8-users/98SA11GJgVA *.a
+
 **Deps:**
 
 `svn checkout http://v8.googlecode.com/svn/trunk/ v8`
