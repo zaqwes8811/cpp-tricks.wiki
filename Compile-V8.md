@@ -2,6 +2,8 @@ Top https://code.google.com/p/v8/wiki/BuildingWithGYP
 
 ###Windows7 / ia32 / VSPE2008 / VSEE2010
 
+https://groups.google.com/forum/#!topic/v8-dev/NFU37axHfSU
+
 **Deps:**
 
 `svn checkout http://v8.googlecode.com/svn/trunk/ v8`
