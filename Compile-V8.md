@@ -9,8 +9,11 @@ https://groups.google.com/forum/#!topic/v8-users/98SA11GJgVA *.a
 **Deps:**
 
 `svn checkout http://v8.googlecode.com/svn/trunk/ v8 -r16258`
+
 https://code.google.com/p/v8/source/detail?r=10448
+
 `svn checkout http://v8.googlecode.com/svn/trunk/ v8 -r10448` - try find scons
+
 `svn co http://src.chromium.org/svn/trunk/tools/third_party/python_26@89111 v8/third_party/python_26`
 `svn co http://src.chromium.org/svn/trunk/deps/third_party/cygwin@66844 v8/third_party/cygwin`
 `svn co http://src.chromium.org/svn/trunk/deps/third_party/icu46@214189 v8/third_party/icu `
