@@ -42,3 +42,7 @@ svn checkout --force https://src.chromium.org/chrome/trunk/deps/third_party/icu4
 - Еще проблемы и решения:
 https://clearscript.codeplex.com/workitem/20 - сразу проблемы
 https://groups.google.com/forum/#!topic/v8-users/nkaXNUVJMDg  !!
+
+### ARM9 / armv5te
+
+http://unix.stackexchange.com/questions/18061/why-does-sh-say-not-found-when-its-definitely-there
