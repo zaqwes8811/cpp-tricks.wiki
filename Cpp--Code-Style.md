@@ -50,7 +50,7 @@ Decision: We use C++ exceptions. Exception safety requires both RAII and differe
 
 **Не нравится в 'Стандартах кодирования С++'**:
 
-- нельзя использовать using in headers, хотя...
+- нельзя использовать using in headers, хотя... Не обсуждается! Нельзя и точка
 
 ###**Итого:**
 
