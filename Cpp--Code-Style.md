@@ -10,7 +10,7 @@
 http://www.chromium.org/developers/coding-style/cpp-dos-and-donts 
 
 - Avoid doing complex initialization in constructors - отдельно выделю, а то бросал исключения в констр.
-Лучше передать сконструированные объекты, через DI. Плюс это улучшает тестабильность
+Лучше передать сконструированные объекты, через DI. Плюс это улучшает тестабильность. Инициализация сырых и умных указателе не бросает исключений
 
 - Interfaces naming
 - Имена полей класса - Typically a variable would be called foo_ and the accessor function foo(). You may also want a mutator function set_foo().
