@@ -34,7 +34,7 @@ Decision: We use C++ exceptions. Exception safety requires both RAII and differe
 - Constructor Initializer Lists
 - "config.h" файл в cpp
 - Java naming
-- s_  для статических полей класса
+- s_  для статических полей класса - вообще-то такие поля в принципе лучше не использовать
 - using внутри классов, но в заголовке, иначе очень захламлен интерфейс - нет все равно не рекомендуют.
 - Null, false and 0 - как в питоне
 
