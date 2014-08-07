@@ -1,6 +1,7 @@
 ###Сведены Google and Blink C++ code style в один. Еще можно полистать "Стандарты кодирования С++".
 - http://www.chromium.org/blink/coding-style
 - http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
+- https://www.securecoding.cert.org/confluence/display/cplusplus/00.+Introduction - CERT code standart
 
 **Нравится в Google:**
 
