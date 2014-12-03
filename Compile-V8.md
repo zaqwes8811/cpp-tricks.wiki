@@ -1,5 +1,8 @@
 Top https://code.google.com/p/v8/wiki/BuildingWithGYP
 
+###Mingw32
+`https://code.google.com/p/v8/issues/detail?id=2197`
+
 ###Windows7 / ia32 / VSPE2008 / VSEE2010
 
 https://groups.google.com/forum/#!topic/v8-dev/NFU37axHfSU
