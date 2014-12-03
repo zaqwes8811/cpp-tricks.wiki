@@ -2,6 +2,7 @@ Top https://code.google.com/p/v8/wiki/BuildingWithGYP
 
 ###Mingw32
 `https://code.google.com/p/v8/issues/detail?id=2197`
+нужно добавить gyp прямо в PYTHONPATH - так никак не хочет находить
 
 ###Windows7 / ia32 / VSPE2008 / VSEE2010
 
