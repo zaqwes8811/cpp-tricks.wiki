@@ -1,3 +1,7 @@
+All changes
+https://code.google.com/p/v8-wiki/wiki/UsingGit
+
+
 Top https://code.google.com/p/v8/wiki/BuildingWithGYP
 
 ###Mingw32
