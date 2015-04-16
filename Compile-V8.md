@@ -57,3 +57,7 @@ https://groups.google.com/forum/#!topic/v8-users/nkaXNUVJMDg  !!
 ### ARM9 / armv5te
 
 http://unix.stackexchange.com/questions/18061/why-does-sh-say-not-found-when-its-definitely-there
+
+
+### Linux / v8_v3.21.1
+read build/ReadMe.txt
